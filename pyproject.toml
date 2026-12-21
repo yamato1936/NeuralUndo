@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "neuralundo"
-version = "0.1.0"
+version = "0.2.0"
 description = "Reversible history for neural network updates"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -13,3 +13,7 @@ license = { text = "MIT" }
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.6"]
+llm = ["torch>=2.6", "transformers>=4.46,<5", "safetensors>=0.4"]
